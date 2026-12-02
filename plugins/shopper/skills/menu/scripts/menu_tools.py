@@ -434,13 +434,16 @@ def norm(text):
 # ---------- nutrition ----------
 
 def dish_nutrition(dish, foods):
+    """Nutrition of one portion. Grams are as bought; `n` is per 100 g of the part that is eaten,
+    so a food sold with bone counts only its `edible` share of the weight."""
     total = [0.0] * 5
     for item in dish.get("ingredients", []):
         food = foods.get(item.get("food"))
         if not food:
             continue
+        eaten = item.get("grams", 0) * food.get("edible", 1)
         for i in range(5):
-            total[i] += food["n"][i] * item.get("grams", 0) / 100
+            total[i] += food["n"][i] * eaten / 100
     return total
 
 

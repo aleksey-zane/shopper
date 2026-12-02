@@ -73,7 +73,7 @@ One JSON object. The example is a two-day menu for one eater, shortened to three
 | `range.start`, `range.days` | First day and number of days. `days` holds exactly that many entries, dated one after another from the start. |
 | `language` | The language of dish names and steps, from the profile. |
 | `avoid` | Lunch and dinner dish names of the previous draft and of the saved menu. Leave it out when there are none. |
-| `extra_foods` | Foods that are not in `foods.json`. `n` is kcal, protein, fat, carbohydrates and fibre per 100 g; `g` the food groups; `a` the allergens. Leave it out when there are none. |
+| `extra_foods` | Foods that are not in `foods.json`. `n` is kcal, protein, fat, carbohydrates and fibre per 100 g of the part that is eaten; `g` the food groups; `a` the allergens; `edible`, only for a food sold with bone and only from a published source, the share of the bought weight that is eaten (as `chicken_leg` in `foods.json`). Leave it out when there are none. |
 | `dishes` | Every dish once, under a short id in Latin letters. |
 | `name` | The dish name in the menu language. |
 | `cook_minutes` | Hands-on minutes for one cooking of the dish: preparing, and cooking that needs someone at the stove. 0 for a dish that needs no cooking. |

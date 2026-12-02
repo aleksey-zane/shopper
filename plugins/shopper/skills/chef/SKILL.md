@@ -85,5 +85,5 @@ When the user asks to move the menu to another start date: set `range.start` to 
     - Prefer foods that have a price. A food marked `missing` cannot be bought: do not use it.
 - **Kitchen.** Only the equipment in the profile, and nothing beyond the cooking skill in it.
 - **Cuisine.** The eaters' favourites first. With none, everyday home cooking of the country whose language the menu is in.
-- **Ingredients.** Only food keys from `foods.json`, in grams of the raw product as bought. When a food is missing, use the closest listed one, or add it under `extra_foods` with honest estimates.
+- **Ingredients.** Only food keys from `foods.json`, in grams of the raw product as bought. A food sold with bone has an `edible` share there: only that share of its weight counts toward calories and protein. When a food is missing, use the closest listed one, or add it under `extra_foods` with honest estimates.
 - **Words.** Dish names and steps in the language from the profile, in everyday words a home cook knows. One to eight short steps per recipe. A step that uses only part of a food names its share ("half of the oil", "the rest of the oil", never "part of the oil"): the script scales amounts to the pot, so steps never carry spoons or grams. A step that cuts says how thick or how big the pieces are; a step that tops or coats says what goes on what.
